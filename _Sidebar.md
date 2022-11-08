@@ -1,4 +1,4 @@
-# 🎨 Teleparty 🖌️
+# [🎨 Teleparty 🖌️](https://github.com/boostcampwm-2022/web15-Teleparty/wiki)
 
 ## Boostcamp Telepathy Specialists
 
