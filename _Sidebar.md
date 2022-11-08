@@ -4,7 +4,7 @@
 
 - 팀 소개
 - 팀 그라운드 룰
-- 팀 컨벤션
+- [팀 컨벤션](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ## 프로젝트
 
