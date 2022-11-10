@@ -13,6 +13,8 @@
 - API 명세
 - ERD, 폴더 구조
 - [회의록](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [Tech Spec](https://docs.google.com/document/d/18kNFE36X32ze_L3WP3UDCB9kHxqq1CVvucLqLYYHjN8)
+- [요구사항 명세](https://docs.google.com/spreadsheets/d/1tZMJ36NgJys48kAvEhh3n5ZIqOPxeX1CApmg2agEfGI)
 
 ## 스프린트 계획
 
