@@ -24,4 +24,6 @@
 
 ## 트러블슈팅
 
-## [멘토링](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%EB%A9%98%ED%86%A0%EB%A7%81-%EB%82%B4%EC%9A%A9-%EC%A0%95%EB%A6%AC)
+## 멘토링
+- [0주차]()
+- [1주차](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/11.9-%EB%A9%98%ED%86%A0%EB%A7%81)
