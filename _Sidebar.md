@@ -24,6 +24,8 @@
 
 ## 회고
 
+- [1주차](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%ED%9A%8C%EA%B3%A0-1%EC%A3%BC%EC%B0%A8)
+
 ## 트러블슈팅
 
 ## 멘토링
