@@ -8,7 +8,7 @@
 
 ## 프로젝트
 
-- 프로토타입, 기획서
+- [프로토타입, 기획서](https://www.figma.com/file/eJuCww7C0RmKiq6DLgi4Xn/%EB%94%94%EC%9E%90%EC%9D%B8?t=BTpDGieHs5LZM5xK-1)
 - [Backlog](https://docs.google.com/spreadsheets/d/16feIf7bpCfcW-cUfWg43fKz4TTCGxb8KIEMAMIwSpy4)
 - API 명세
 - ERD, 폴더 구조
