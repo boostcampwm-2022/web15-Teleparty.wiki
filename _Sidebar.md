@@ -9,7 +9,7 @@
 ## 프로젝트
 
 - 프로토타입, 기획서
-- Backlog
+- [Backlog](https://docs.google.com/spreadsheets/d/16feIf7bpCfcW-cUfWg43fKz4TTCGxb8KIEMAMIwSpy4)
 - API 명세
 - ERD, 폴더 구조
 - [회의록](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
