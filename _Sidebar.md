@@ -1,12 +1,12 @@
 # 🎨 [Teleparty](https://github.com/boostcampwm-2022/web15-Teleparty/wiki) 🖌️
 
-## Boostcamp Telepathy Specialists
+## 👨‍💻 Boostcamp Telepathy Specialists
 
 - [팀 소개](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%ED%8C%80-%EC%86%8C%EA%B0%9C)
 - [팀 그라운드 룰](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [팀 컨벤션](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
-## 프로젝트
+## 📜 프로젝트
 
 - [프로토타입, 기획서](https://www.figma.com/file/eJuCww7C0RmKiq6DLgi4Xn/%EB%94%94%EC%9E%90%EC%9D%B8?t=BTpDGieHs5LZM5xK-1)
 - [Backlog](https://docs.google.com/spreadsheets/d/16feIf7bpCfcW-cUfWg43fKz4TTCGxb8KIEMAMIwSpy4)
@@ -16,22 +16,22 @@
 - [Tech Spec](https://docs.google.com/document/d/18kNFE36X32ze_L3WP3UDCB9kHxqq1CVvucLqLYYHjN8)
 - [요구사항 명세](https://docs.google.com/spreadsheets/d/1tZMJ36NgJys48kAvEhh3n5ZIqOPxeX1CApmg2agEfGI)
 - [기술스택 선정이유](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D-%EC%84%A0%EC%A0%95-%EC%9D%B4%EC%9C%A0)
-## 스프린트 계획
+## 📆 스프린트 계획
 - [2주차](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
 
-## 데일리 스크럼
+## ⏰ 데일리 스크럼
 
 - [1주차](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-1%EC%A3%BC%EC%B0%A8)
 - [2주차](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-2%EC%A3%BC%EC%B0%A8)
 
-## 회고
+## ✍ 회고
 
 - [1주차](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%ED%9A%8C%EA%B3%A0-1%EC%A3%BC%EC%B0%A8)
 
-## 트러블슈팅
+## 🚀 트러블슈팅
 - [리눅스 Node.js 버전 호환 문제](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%EB%A6%AC%EB%88%85%EC%8A%A4-Node.js-%ED%98%B8%ED%99%98-%EB%AC%B8%EC%A0%9C)
 - [NGINX에 HTTPS 적용과정](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/NGINX%EC%97%90-HTTPS-%EC%A0%81%EC%9A%A9-%EA%B3%BC%EC%A0%95)
 
-## 멘토링
+## 👩‍🏫 멘토링
 - [0주차](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%EB%A9%98%ED%86%A0%EB%A7%81-0%EC%A3%BC%EC%B0%A8)
 - [1주차](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%EB%A9%98%ED%86%A0%EB%A7%81-1%EC%A3%BC%EC%B0%A8)
