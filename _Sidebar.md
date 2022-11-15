@@ -30,6 +30,7 @@
 
 ## 트러블슈팅
 - [리눅스 Node.js 버전 호환 문제](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%EB%A6%AC%EB%88%85%EC%8A%A4-Node.js-%ED%98%B8%ED%99%98-%EB%AC%B8%EC%A0%9C)
+- [NGINX에 HTTPS 적용하기](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/NGINX%EC%97%90-HTTPS-%EC%A0%81%EC%9A%A9-%EA%B3%BC%EC%A0%95)
 
 ## 멘토링
 - [0주차](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%EB%A9%98%ED%86%A0%EB%A7%81-0%EC%A3%BC%EC%B0%A8)
