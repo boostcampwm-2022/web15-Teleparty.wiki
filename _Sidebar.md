@@ -37,3 +37,6 @@
 - [0주차](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%EB%A9%98%ED%86%A0%EB%A7%81-0%EC%A3%BC%EC%B0%A8)
 - [1주차](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%EB%A9%98%ED%86%A0%EB%A7%81-1%EC%A3%BC%EC%B0%A8)
 - [2주차](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%EB%A9%98%ED%86%A0%EB%A7%81-2%EC%A3%BC%EC%B0%A8)
+
+## 타입스크립트 스터디
+- 2주차
