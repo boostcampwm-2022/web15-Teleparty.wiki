@@ -39,4 +39,4 @@
 - [2주차](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%EB%A9%98%ED%86%A0%EB%A7%81-2%EC%A3%BC%EC%B0%A8)
 
 ## 타입스크립트 스터디
-- 2주차
+- [2주차](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/11.19-%ED%83%80%EC%9E%85%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-%EC%8A%A4%ED%84%B0%EB%94%94)
