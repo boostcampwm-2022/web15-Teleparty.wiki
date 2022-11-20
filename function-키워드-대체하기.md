@@ -49,6 +49,6 @@ class Shape {
 - ES6에 추가된 새로운 문법들로 function 키워드를 제거해봐도 좋겠다!
 
 
-[노션 링크](https://puzzled-dingo-f69.notion.site/function-vs-arrow-function-2f8b011f46514796868a23bd805f6697)
-
 [참고한 동영상](https://www.youtube.com/watch?v=LPEwb5plEoU&t=16s&ab_channel=FE%EC%9E%AC%EB%82%A8)
+
+[노션](https://puzzled-dingo-f69.notion.site/function-vs-arrow-function-2f8b011f46514796868a23bd805f6697)
