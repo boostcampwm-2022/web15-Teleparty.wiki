@@ -23,12 +23,12 @@ ReactDOM.createRoot(document.getElementById("root") as HTMLElement).render(
 - StrictMode는 어플리케이션 내의 잠재적인 문제를 알아내기 위한 도구이다.
 - 개발 모드에서만 적용되므로, 배포 모드에까지 영향을 미치진 않는다.
 - React 공식 문서에서 제공하는 StrictMode가 찾아낼 수 있는 것은 다음과 같다.
-    - [[안전하지 않은 생명주기를 사용하는 컴포넌트 발견](https://ko.reactjs.org/docs/strict-mode.html#identifying-unsafe-lifecycles)](https://ko.reactjs.org/docs/strict-mode.html#identifying-unsafe-lifecycles)
-    - [[레거시 문자열 ref 사용에 대한 경고](https://ko.reactjs.org/docs/strict-mode.html#warning-about-legacy-string-ref-api-usage)](https://ko.reactjs.org/docs/strict-mode.html#warning-about-legacy-string-ref-api-usage)
-    - [[권장되지 않는 findDOMNode 사용에 대한 경고](https://ko.reactjs.org/docs/strict-mode.html#warning-about-deprecated-finddomnode-usage)](https://ko.reactjs.org/docs/strict-mode.html#warning-about-deprecated-finddomnode-usage)
-    - [[예상치 못한 부작용 검사](https://ko.reactjs.org/docs/strict-mode.html#detecting-unexpected-side-effects)](https://ko.reactjs.org/docs/strict-mode.html#detecting-unexpected-side-effects)
-    - [[레거시 context API 검사](https://ko.reactjs.org/docs/strict-mode.html#detecting-legacy-context-api)](https://ko.reactjs.org/docs/strict-mode.html#detecting-legacy-context-api)
-    - [[Ensuring reusable state](https://ko.reactjs.org/docs/strict-mode.html#ensuring-reusable-state)](https://ko.reactjs.org/docs/strict-mode.html#ensuring-reusable-state)
+    - [안전하지 않은 생명주기를 사용하는 컴포넌트 발견](https://ko.reactjs.org/docs/strict-mode.html#identifying-unsafe-lifecycles)
+    - [레거시 문자열 ref 사용에 대한 경고](https://ko.reactjs.org/docs/strict-mode.html#warning-about-legacy-string-ref-api-usage)
+    - [권장되지 않는 findDOMNode 사용에 대한 경고](https://ko.reactjs.org/docs/strict-mode.html#warning-about-deprecated-finddomnode-usage)
+    - [예상치 못한 부작용 검사](https://ko.reactjs.org/docs/strict-mode.html#detecting-unexpected-side-effects)
+    - [레거시 context API 검사](https://ko.reactjs.org/docs/strict-mode.html#detecting-legacy-context-api)
+    - [Ensuring reusable state](https://ko.reactjs.org/docs/strict-mode.html#ensuring-reusable-state)
 - 위험한 요소를 검사하거나 경고를 제공하는 것을 볼 수 있다.
 - 하지만.. 왜 2번 호출되는지 모르겠어!!!
 
