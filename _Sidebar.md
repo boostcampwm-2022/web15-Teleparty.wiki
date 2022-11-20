@@ -38,5 +38,11 @@
 - [1주차](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%EB%A9%98%ED%86%A0%EB%A7%81-1%EC%A3%BC%EC%B0%A8)
 - [2주차](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%EB%A9%98%ED%86%A0%EB%A7%81-2%EC%A3%BC%EC%B0%A8)
 
+## 🔧 기술 공유
+
+- [function 키워드 대체하기](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/function-%ED%82%A4%EC%9B%8C%EB%93%9C-%EB%8C%80%EC%B2%B4%ED%95%98%EA%B8%B0)
+- [Vite 과연 쓸만할까?](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/Vite-%EA%B3%BC%EC%97%B0-%EC%93%B8%EB%A7%8C%ED%95%A0%EA%B9%8C%3F)
+- [React.StrictMode](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/React.StrictMode)
+
 ## 📙 타입스크립트 스터디
 - [2주차](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/11.19-%ED%83%80%EC%9E%85%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-%EC%8A%A4%ED%84%B0%EB%94%94)
