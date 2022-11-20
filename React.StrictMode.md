@@ -63,4 +63,4 @@ ReactDOM.createRoot(document.getElementById("root") as HTMLElement).render(
 
 [Strict 모드 - React](https://ko.reactjs.org/docs/strict-mode.html#ensuring-reusable-state)
 
-[노션 문서](https://puzzled-dingo-f69.notion.site/React-StrictMode-6fb02890615b475ea5a0c604c1dcd8ce)
+[노션](https://puzzled-dingo-f69.notion.site/React-StrictMode-6fb02890615b475ea5a0c604c1dcd8ce)
