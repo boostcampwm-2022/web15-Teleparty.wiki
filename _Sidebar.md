@@ -24,6 +24,7 @@
 
 - [1주차](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-1%EC%A3%BC%EC%B0%A8)
 - [2주차](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-2%EC%A3%BC%EC%B0%A8)
+- [3주차](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-3%EC%A3%BC%EC%B0%A8)
 
 ## ✍ 회고
 
