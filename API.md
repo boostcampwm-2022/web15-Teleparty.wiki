@@ -1,3 +1,62 @@
+# SOCKET - 캐치마인드
+
+
+## 요약
+### client -> server
+|event|payload|설명
+|------|---|---|
+|join|닉네임, (방번호)|사용자가 접속했을 때 발생|
+
+
+###
+### server -> client
+|event|payload|설명
+|------|---|---|
+|join|해당 방에 있는 플레이어 정보리스트|접속한 방에 있는 모든 플레이어에게 플레이어 리스트 전송|
+
+
+### join이벤트
+- 설명
+   - 새로운 플레이어가 접속했을 때 발생
+   - 방 번호를 같이 보낼 경우 해당 방으로 참가 -> 방 번호가 유효하지 않은 경우 새로운 방으로 접속
+   - 현재 방에 있는 모든 플레이어에게(자신포함) 업데이트된 플레이어 리스트 전송
+- 요청 예시
+```jsx
+{
+  userName: string,
+  roomId: string
+}
+```
+- 응답 예시
+```jsx
+[
+  {
+    userName: string,
+    userId : string,
+    avata: string,
+    score: number
+  },
+  {
+    userName: string,
+    userId : string,
+    avata: string,
+    score: number
+  }
+]
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
 # SOCKET - 그림판 (안쓰는 API)
 
 ```jsx
