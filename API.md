@@ -6,44 +6,199 @@
 |event|payload|설명
 |------|---|---|
 |join|닉네임, (방번호)|사용자가 접속했을 때 발생|
-
+|mode-change|게임 모드|방장이 게임 모드를 변경했을 때 발생|
+|game-start|게임 모드| 게임 시작 버튼을 눌렀을 때 발생|
+|chatting|피어id, 메세지| 채팅을 보냈을 때 발생|
+|input-keyword|제시어|제시어를 설정하고 보냈을 때 발생|
+|round-ready||다음 라운드 버튼을 눌렀을 때 발생|
 
 ###
 ### server -> client
 |event|payload|설명
 |------|---|---|
-|join|해당 방에 있는 플레이어 정보리스트|접속한 방에 있는 모든 플레이어에게 플레이어 리스트 전송|
+|new-joinplayer|플레이어 인터페이스(아래참조)|사용자가 접속했을 때 원래 방에 있던 사람에게|
+|join| 룸 번호, 플레이어 인터페이스 리스트|사용자가 접속했을 때 들어온 사용자에게|
+|mode-change|게임 모드|방장이 게임모드 변경 시 방의 모든 사용자에게|
+|game-start|게임모드, 총 라운드, 라운드 정보(아래참조)| 방장이 게임 시작을 눌렀을 때 방의 모든 사용자에게|
+|chatting|피어번호, 메세지| 채팅이 보내졌을 때 방의 모든 사람에게|
+|draw-start|현재 턴 플레이어| 제시어 설정이 완료되었을 때 모든 사람에게|
+|round-end|맞춘사람, 점수 리스트, 게임 끝 여부| 타이머가 종료되거나 정답을 맞췄을 때 방의 모든 사용자에게|
+|round-ready|완료 신호를 보낸 사람|다음라운드 버튼을 눌렀을 때 방의 모든 사용자에게| 
+|round-start|라운드 정보(아래참조)|모든사람이 다음 라운드 버튼을 눌렀을 때 모든 사용자에게|
 
 
 ### join 이벤트
 - 설명
    - 새로운 플레이어가 접속했을 때 발생
    - 방 번호를 같이 보낼 경우 해당 방으로 참가 -> 방 번호가 유효하지 않은 경우 새로운 방으로 접속
-   - 현재 방에 있는 모든 플레이어에게(자신포함) 업데이트된 플레이어 리스트 전송
+   - 현재 방에 있는 모든 플레이어에게 업데이트된 플레이어 전송
+   - 자신에게는 모든 플레이어 리스트 전송
 - 요청 예시
 ```jsx
 {
-  userName: string,
+  userName:string, 
+  avata: string, 
+  roomId: string | null
+}
+```
+
+- 응답 예시
+
+**플레이어 인터페이스**
+```
+interface Player {
+  peerId: string;
+  userName: string;
+  avataURL: string;
+  isHost: boolean;
+  isMicOn: boolean;
+}
+```
+이미 방에 있던 사람 new-joinplayer
+```
+Player
+```
+새로 들어온 사람 join
+```jsx
+{
   roomId: string
+  players: Player[]
+}
+```
+
+
+### mode-change 이벤트
+- 설명
+   - 방 화면에서 게임을 선택했을 때 발생하는 이벤트
+   - 같은 방의 다른 모든 사용자들에게 전달
+
+- 요청 예시
+```jsx
+{
+  gameMode: string
 }
 ```
 - 응답 예시
 ```jsx
-[
-  {
-    userName: string,
-    userId : string,
-    avata: string,
-    score: number
-  },
-  {
-    userName: string,
-    userId : string,
-    avata: string,
-    score: number
-  }
-]
+{
+  gameMode: string
+}
 ```
+
+### game-start 이벤트
+- 설명
+   - 방 화면에서 게임을 선택하고 게임시작 버튼을 눌렀을 때 발생
+   - 같은 방의 다른 모든 사용자에게 전달
+
+인터페이스
+```
+{
+  roundTime: number
+  currentRound: number
+  turnPlayer: string (peerId와 같음)
+}
+```
+
+- 요청 예시
+```jsx
+{
+  gameMode: string
+}
+```
+- 응답 예시
+```jsx
+{
+  gameMode: string
+  totalRound: number
+  roundInfo : CatchMindRoundInfo
+}
+```
+
+###  chatting 이벤트
+- 설명
+   - 채팅을 전송했을 때 발생하는 이벤트
+   - 같은 방의 다른 모든 사용자들에게 전달
+   - 게임 플레이 중에는 정답을 맞추는 용도로 사용가능
+
+- 요청 예시
+```jsx
+{
+  peerId:string
+  message: string
+}
+```
+- 응답 예시
+```jsx
+{
+  peerId: string
+  message: string
+}
+```
+
+
+###  input-keyword 이벤트
+- 설명
+   - 제시어를 설정하고 완료 버튼을 누르면 발생하는 이벤트
+   - 같은 방의 다른 모든 사용자들에게 현재 턴 플레이어 전달
+
+- 요청 예시
+```jsx
+{
+  keyword: string
+}
+```
+- 응답 예시
+```jsx
+{
+  turnPlayer: string (peerId와 같음)
+}
+
+
+###  round-end 이벤트
+- 설명
+   - 제시어를 맞추거나 timeout되었을 때 발생
+   - 같은 방의 다른 모든 사용자들에게 해당 라운드 정보 전달
+
+- 응답 예시
+```jsx
+{
+  roundWinner: string(peerId와 같음) | null(타이머 종료시)
+  playerScoreList: { peerId:  string, score: number}[] (플레이어 전체)
+  isLastRound: boolean
+}
+```
+
+
+
+###  round-ready 이벤트
+- 설명
+   - 라운드 종료 후 다음 라운드로 이동 버튼을 클릭하면 발생
+   - 같은 방의 다른 모든 사용자들에게 누른 사람의 정보 전달
+   - 모든 방 사용자가 ready하면 round-start 이벤트 발생
+
+- 요청 예시
+```jsx
+```
+
+- 응답 예시
+```jsx
+{
+  peerId: string 
+}
+```
+
+###  round-start 이벤트
+- 설명
+   - 모든 방 사용자가 ready하면 round-start 이벤트 발생
+   - 모든 방 사용자에게 다음라운드 정보 전달
+
+- 응답 예시
+```jsx
+{
+   roundInfo : CatchMindRoundInfo
+}
+```
+
 
 <br>
 <br>
