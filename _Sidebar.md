@@ -16,7 +16,7 @@
 - [Tech Spec](https://docs.google.com/document/d/18kNFE36X32ze_L3WP3UDCB9kHxqq1CVvucLqLYYHjN8)
 - [요구사항 명세](https://docs.google.com/spreadsheets/d/1tZMJ36NgJys48kAvEhh3n5ZIqOPxeX1CApmg2agEfGI)
 - [기술스택 선정이유](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D-%EC%84%A0%EC%A0%95-%EC%9D%B4%EC%9C%A0)
-- [DDD 설계 회의](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/DDD-%EC%84%A4%EA%B3%84-%ED%9A%8C%EC%9D%98)
+- [DDD 설계](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/DDD-%EC%84%A4%EA%B3%84-%ED%9A%8C%EC%9D%98)
 
 ## 📆 스프린트 계획
 - [2주차](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
