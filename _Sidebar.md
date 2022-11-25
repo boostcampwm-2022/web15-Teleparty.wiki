@@ -32,6 +32,7 @@
 
 - [1주차](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%ED%9A%8C%EA%B3%A0-1%EC%A3%BC%EC%B0%A8)
 - [2주차](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%ED%9A%8C%EA%B3%A0-2%EC%A3%BC%EC%B0%A8)
+- [3주차](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%ED%9A%8C%EA%B3%A0-3%EC%A3%BC%EC%B0%A8)
 
 ## 🚀 트러블슈팅
 - [리눅스 Node.js 버전 호환 문제](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%EB%A6%AC%EB%88%85%EC%8A%A4-Node.js-%ED%98%B8%ED%99%98-%EB%AC%B8%EC%A0%9C)
