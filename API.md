@@ -90,7 +90,7 @@ Player
    - 방 화면에서 게임을 선택하고 게임시작 버튼을 눌렀을 때 발생
    - 같은 방의 다른 모든 사용자에게 전달
 
-인터페이스
+CatchMindRoundInfo 인터페이스
 ```
 {
   roundTime: number
