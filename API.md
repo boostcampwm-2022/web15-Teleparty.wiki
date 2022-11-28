@@ -152,7 +152,7 @@ Player
 {
   turnPlayer: string (peerId와 같음)
 }
-
+```
 
 ###  round-end 이벤트
 - 설명
