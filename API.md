@@ -16,7 +16,7 @@
 ### server -> client
 |event|payload|설명
 |------|---|---|
-|new-joinplayer|플레이어 인터페이스(아래참조)|사용자가 접속했을 때 원래 방에 있던 사람에게|
+|new-join|플레이어 인터페이스(아래참조)|사용자가 접속했을 때 원래 방에 있던 사람에게|
 |join| 룸 번호, 플레이어 인터페이스 리스트|사용자가 접속했을 때 들어온 사용자에게|
 |mode-change|게임 모드|방장이 게임모드 변경 시 방의 모든 사용자에게|
 |game-start|게임모드, 총 라운드, 라운드 정보(아래참조)| 방장이 게임 시작을 눌렀을 때 방의 모든 사용자에게|
@@ -54,7 +54,7 @@ interface Player {
   isMicOn: boolean;
 }
 ```
-이미 방에 있던 사람 new-joinplayer
+이미 방에 있던 사람 new-join
 ```
 Player
 ```
