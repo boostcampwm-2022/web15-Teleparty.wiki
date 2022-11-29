@@ -9,21 +9,21 @@
 |mode-change|게임 모드|방장이 게임 모드를 변경했을 때 발생|
 |game-start|게임 모드| 게임 시작 버튼을 눌렀을 때 발생|
 |chatting|피어id, 메세지| 채팅을 보냈을 때 발생|
-|input-keyword|제시어|제시어를 설정하고 보냈을 때 발생|
-|round-ready||다음 라운드 버튼을 눌렀을 때 발생|
+|[input-keyword](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API#input-keyword-%EC%9D%B4%EB%B2%A4%ED%8A%B8)|제시어|제시어를 설정하고 보냈을 때 발생|
+|[round-ready](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API#round-ready-%EC%9D%B4%EB%B2%A4%ED%8A%B8)||다음 라운드 버튼을 눌렀을 때 발생|
 
 ###
 ### server -> client
 |event|payload|설명
 |------|---|---|
-|new-join|플레이어 인터페이스(아래참조)|사용자가 접속했을 때 원래 방에 있던 사람에게|
-|join| 룸 번호, 플레이어 인터페이스 리스트|사용자가 접속했을 때 들어온 사용자에게|
-|mode-change|게임 모드|방장이 게임모드 변경 시 방의 모든 사용자에게|
-|game-start|게임모드, 총 라운드, 라운드 정보(아래참조)| 방장이 게임 시작을 눌렀을 때 방의 모든 사용자에게|
-|chatting|피어번호, 메세지| 채팅이 보내졌을 때 방의 모든 사람에게|
+|[new-join](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API#join-%EC%9D%B4%EB%B2%A4%ED%8A%B8)|플레이어 인터페이스(아래참조)|사용자가 접속했을 때 원래 방에 있던 사람에게|
+|[join](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API#join-%EC%9D%B4%EB%B2%A4%ED%8A%B8)| 룸 번호, 플레이어 인터페이스 리스트|사용자가 접속했을 때 들어온 사용자에게|
+|[mode-change](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API#mode-change-%EC%9D%B4%EB%B2%A4%ED%8A%B8)|게임 모드|방장이 게임모드 변경 시 방의 모든 사용자에게|
+|[game-start](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API#game-start-%EC%9D%B4%EB%B2%A4%ED%8A%B8)|게임모드, 총 라운드, 라운드 정보(아래참조)| 방장이 게임 시작을 눌렀을 때 방의 모든 사용자에게|
+|[chatting](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API#chatting-%EC%9D%B4%EB%B2%A4%ED%8A%B8)|피어번호, 메세지| 채팅이 보내졌을 때 방의 모든 사람에게|
 |draw-start|현재 턴 플레이어| 제시어 설정이 완료되었을 때 모든 사람에게|
-|round-end|맞춘사람, 점수 리스트, 게임 끝 여부| 타이머가 종료되거나 정답을 맞췄을 때 방의 모든 사용자에게|
-|round-ready|완료 신호를 보낸 사람|다음라운드 버튼을 눌렀을 때 방의 모든 사용자에게| 
+|[round-end](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API#round-end-%EC%9D%B4%EB%B2%A4%ED%8A%B8)|맞춘사람, 점수 리스트, 게임 끝 여부| 타이머가 종료되거나 정답을 맞췄을 때 방의 모든 사용자에게|
+|[round-ready](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API#round-ready-%EC%9D%B4%EB%B2%A4%ED%8A%B8)|완료 신호를 보낸 사람|다음라운드 버튼을 눌렀을 때 방의 모든 사용자에게| 
 |[round-start](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API#round-start-%EC%9D%B4%EB%B2%A4%ED%8A%B8)|라운드 정보(아래참조)|모든사람이 다음 라운드 버튼을 눌렀을 때 모든 사용자에게|
 |[error](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API#error-%EC%9D%B4%EB%B2%A4%ED%8A%B8)|메시지(아래참조)| 로직을 처리하는 도중 예외상황이 발생했을 때  발생 시킨 사람한테 |
 
