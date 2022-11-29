@@ -24,7 +24,7 @@
 |draw-start|현재 턴 플레이어| 제시어 설정이 완료되었을 때 모든 사람에게|
 |round-end|맞춘사람, 점수 리스트, 게임 끝 여부| 타이머가 종료되거나 정답을 맞췄을 때 방의 모든 사용자에게|
 |round-ready|완료 신호를 보낸 사람|다음라운드 버튼을 눌렀을 때 방의 모든 사용자에게| 
-|[round-start](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API/_edit#round-start-%EC%9D%B4%EB%B2%A4%ED%8A%B8)|라운드 정보(아래참조)|모든사람이 다음 라운드 버튼을 눌렀을 때 모든 사용자에게|
+|[round-start](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API#round-start-%EC%9D%B4%EB%B2%A4%ED%8A%B8)|라운드 정보(아래참조)|모든사람이 다음 라운드 버튼을 눌렀을 때 모든 사용자에게|
 |[error](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API#error-%EC%9D%B4%EB%B2%A4%ED%8A%B8)|메시지(아래참조)| 로직을 처리하는 도중 예외상황이 발생했을 때  발생 시킨 사람한테 |
 
 
