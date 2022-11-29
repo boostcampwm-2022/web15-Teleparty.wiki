@@ -5,10 +5,10 @@
 ### client -> server
 |event|payload|설명
 |------|---|---|
-|join|닉네임, (방번호)|사용자가 접속했을 때 발생|
-|mode-change|게임 모드|방장이 게임 모드를 변경했을 때 발생|
-|game-start|게임 모드| 게임 시작 버튼을 눌렀을 때 발생|
-|chatting|피어id, 메세지| 채팅을 보냈을 때 발생|
+|[join](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API#join-%EC%9D%B4%EB%B2%A4%ED%8A%B8)|닉네임, (방번호)|사용자가 접속했을 때 발생|
+|[mode-change](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API#mode-change-%EC%9D%B4%EB%B2%A4%ED%8A%B8)|게임 모드|방장이 게임 모드를 변경했을 때 발생|
+|[game-start](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API#game-start-%EC%9D%B4%EB%B2%A4%ED%8A%B8)|게임 모드| 게임 시작 버튼을 눌렀을 때 발생|
+|[chatting](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API#chatting-%EC%9D%B4%EB%B2%A4%ED%8A%B8)|피어id, 메세지| 채팅을 보냈을 때 발생|
 |[input-keyword](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API#input-keyword-%EC%9D%B4%EB%B2%A4%ED%8A%B8)|제시어|제시어를 설정하고 보냈을 때 발생|
 |[round-ready](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API#round-ready-%EC%9D%B4%EB%B2%A4%ED%8A%B8)||다음 라운드 버튼을 눌렀을 때 발생|
 
