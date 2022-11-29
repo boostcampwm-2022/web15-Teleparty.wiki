@@ -21,7 +21,7 @@
 |[mode-change](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API#mode-change-%EC%9D%B4%EB%B2%A4%ED%8A%B8)|게임 모드|방장이 게임모드 변경 시 방의 모든 사용자에게|
 |[game-start](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API#game-start-%EC%9D%B4%EB%B2%A4%ED%8A%B8)|게임모드, 총 라운드, 라운드 정보(아래참조)| 방장이 게임 시작을 눌렀을 때 방의 모든 사용자에게|
 |[chatting](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API#chatting-%EC%9D%B4%EB%B2%A4%ED%8A%B8)|피어번호, 메세지| 채팅이 보내졌을 때 방의 모든 사람에게|
-|draw-start|현재 턴 플레이어| 제시어 설정이 완료되었을 때 모든 사람에게|
+|[draw-start](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API#input-keyword-%EC%9D%B4%EB%B2%A4%ED%8A%B8)|현재 턴 플레이어| 제시어 설정이 완료되었을 때 모든 사람에게|
 |[round-end](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API#round-end-%EC%9D%B4%EB%B2%A4%ED%8A%B8)|맞춘사람, 점수 리스트, 게임 끝 여부| 타이머가 종료되거나 정답을 맞췄을 때 방의 모든 사용자에게|
 |[round-ready](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API#round-ready-%EC%9D%B4%EB%B2%A4%ED%8A%B8)|완료 신호를 보낸 사람|다음라운드 버튼을 눌렀을 때 방의 모든 사용자에게| 
 |[round-start](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API#round-start-%EC%9D%B4%EB%B2%A4%ED%8A%B8)|라운드 정보(아래참조)|모든사람이 다음 라운드 버튼을 눌렀을 때 모든 사용자에게|
