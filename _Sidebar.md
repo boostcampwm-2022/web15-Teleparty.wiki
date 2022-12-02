@@ -54,6 +54,8 @@
 - [DDD 간단 요약](https://www.notion.so/2221520b9213407296ce40e035817fcc?showMoveTo=true&saveParent=true)
 - [배포전략](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%EB%B0%B0%ED%8F%AC%EC%A0%84%EB%9E%B5)
 - [쿠버네티스(개념적인것만)](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%EC%BF%A0%EB%B2%84%EB%84%A4%ED%8B%B0%EC%8A%A4(%EA%B0%9C%EB%85%90%EC%A0%81%EC%9D%B8%EA%B2%83%EB%A7%8C))
+- [크로스 브라우징](https://m4nd4r1n.notion.site/m4nd4r1n/Cross-Browsing-b0b2483c6cb744ffa0d3f6ce5ad947a3)
+- [exhaustive-deps에 관하여](https://m4nd4r1n.notion.site/m4nd4r1n/exhaustive-deps-b796e27aa2ea42809cbd1563e393640a)
 
 ## 📙 타입스크립트 스터디
 - [2주차](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/11.19-%ED%83%80%EC%9E%85%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-%EC%8A%A4%ED%84%B0%EB%94%94)
