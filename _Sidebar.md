@@ -40,16 +40,20 @@
 - [3주차](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%ED%9A%8C%EA%B3%A0-3%EC%A3%BC%EC%B0%A8)
 - [4주차](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%ED%9A%8C%EA%B3%A0-4%EC%A3%BC%EC%B0%A8)
 
-## 🚀 트러블슈팅
-- [리눅스 Node.js 버전 호환 문제](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%EB%A6%AC%EB%88%85%EC%8A%A4-Node.js-%ED%98%B8%ED%99%98-%EB%AC%B8%EC%A0%9C)
-- [NGINX에 HTTPS 적용과정](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/NGINX%EC%97%90-HTTPS-%EC%A0%81%EC%9A%A9-%EA%B3%BC%EC%A0%95)
-- [NGINX redirect 설정](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/NGINX-%EB%A6%AC%EB%8B%A4%EC%9D%B4%EB%A0%89%ED%8A%B8-%EC%84%A4%EC%A0%95)
-
 ## 👩‍🏫 멘토링
 - [0주차](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%EB%A9%98%ED%86%A0%EB%A7%81-0%EC%A3%BC%EC%B0%A8)
 - [1주차](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%EB%A9%98%ED%86%A0%EB%A7%81-1%EC%A3%BC%EC%B0%A8)
 - [2주차](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%EB%A9%98%ED%86%A0%EB%A7%81-2%EC%A3%BC%EC%B0%A8)
 - [3주차](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%EB%A9%98%ED%86%A0%EB%A7%81-3%EC%A3%BC%EC%B0%A8)
+
+## 🚀 트러블슈팅
+- [리눅스 Node.js 버전 호환 문제](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%EB%A6%AC%EB%88%85%EC%8A%A4-Node.js-%ED%98%B8%ED%99%98-%EB%AC%B8%EC%A0%9C)
+- [NGINX에 HTTPS 적용과정](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/NGINX%EC%97%90-HTTPS-%EC%A0%81%EC%9A%A9-%EA%B3%BC%EC%A0%95)
+- [NGINX redirect 설정](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/NGINX-%EB%A6%AC%EB%8B%A4%EC%9D%B4%EB%A0%89%ED%8A%B8-%EC%84%A4%EC%A0%95)
+
+## 📝 개발 일지
+
+- [Canvas 컴포넌트 성능 개선기](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/Canvas-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0%EA%B8%B0)
 
 ## 🔧 기술 공유
 
