@@ -47,7 +47,7 @@ npm i -D lint-staged
 
 - 문제가 발생했다. 우리 프로젝트는 하나의 리포지토리에 프론트엔드, 백엔드 각각의 패키지가 있는 상태였다.
 - 프론트, 백 서로 다른 `.eslintrc`파일을 사용하고 있는데, 이를 각각 적용시켜야한다!!
-- 다행히 `lint-staged` 공식 문서에서 해당 내용을 찾을 수 있었다. [해당 링크](https://github.com/okonet/lint-staged#how-to-use-lint-staged-in-a-multi-package-monorepo)# 
+- 다행히 `lint-staged` 공식 문서에서 해당 내용을 찾을 수 있었다. [해당 링크](https://github.com/okonet/lint-staged#how-to-use-lint-staged-in-a-multi-package-monorepo)
 
 ```js
 // When running, lint-staged will always use the configuration closest to a staged file,
