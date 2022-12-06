@@ -97,3 +97,5 @@
 - uplink는 1개, 상대의 수만큼의 downlink를 연결
 - Mesh 방식보단 느리지만, 비슷한 수준의 실시간성 보장
 - MCU 방식보다 클라이언트가 받는 부하가 증가, 서버가 받는 부하가 감소
+
+[노션 링크](https://puzzled-dingo-f69.notion.site/WebRTC-f86b621eec334dc380d0701c716ef73c)
