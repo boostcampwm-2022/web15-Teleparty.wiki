@@ -124,5 +124,5 @@ WebRTC의 media streams의 wrapper이다. peer.call혹은 call이벤트로 얻�
 - close - 연결되어있는 둘중 한명이 종료했을 때 발생
 - error - 에러가 발생했을 때
 
-[공식 문서](https://peerjs.com/)
+[공식 문서](https://peerjs.com/)   
 [노션 링크](https://puzzled-dingo-f69.notion.site/PeerJS-3314b48cba5a48338dd096793a4aff92)
