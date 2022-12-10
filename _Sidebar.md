@@ -57,6 +57,8 @@
 
 - [Canvas 컴포넌트 성능 개선기](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/Canvas-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0%EA%B8%B0)
 - [입력 리렌더링 개선](https://m4nd4r1n.notion.site/75e6d74d09d44dbaa1c4cc25a87b38e4)
+- [monorepo 환경에서 husky를 이용한 린팅 적용하기](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/monorepo-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-husky%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EB%A6%B0%ED%8C%85-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
+- [Web Audio API를 이용한 음성 감지](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/Web-Audio-API%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%9D%8C%EC%84%B1-%EA%B0%90%EC%A7%80)
 
 ## 🔧 기술 공유
 
@@ -68,6 +70,8 @@
 - [쿠버네티스(개념적인것만)](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%EC%BF%A0%EB%B2%84%EB%84%A4%ED%8B%B0%EC%8A%A4(%EA%B0%9C%EB%85%90%EC%A0%81%EC%9D%B8%EA%B2%83%EB%A7%8C))
 - [크로스 브라우징](https://m4nd4r1n.notion.site/m4nd4r1n/Cross-Browsing-b0b2483c6cb744ffa0d3f6ce5ad947a3)
 - [exhaustive-deps에 관하여](https://m4nd4r1n.notion.site/m4nd4r1n/exhaustive-deps-b796e27aa2ea42809cbd1563e393640a)
+- [프로젝트를 위한 WebRTC 간단 정리](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EB%A5%BC-%EC%9C%84%ED%95%9C-WebRTC-%EA%B0%84%EB%8B%A8-%EC%A0%95%EB%A6%AC)
+- [프로젝트를 위한 PeerJS 간단 정리](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EB%A5%BC-%EC%9C%84%ED%95%9C-PeerJS-%EA%B0%84%EB%8B%A8-%EC%A0%95%EB%A6%AC)
 
 ## 📙 타입스크립트 스터디
 - [2주차](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/11.19-%ED%83%80%EC%9E%85%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-%EC%8A%A4%ED%84%B0%EB%94%94)
