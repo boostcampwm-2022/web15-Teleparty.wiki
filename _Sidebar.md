@@ -62,8 +62,8 @@
 - [입력 리렌더링 개선](https://m4nd4r1n.notion.site/75e6d74d09d44dbaa1c4cc25a87b38e4)
 - [monorepo 환경에서 husky + lint 적용하기](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/monorepo-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-husky%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EB%A6%B0%ED%8C%85-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
 - [Web Audio API를 이용한 음성 감지](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/Web-Audio-API%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%9D%8C%EC%84%B1-%EA%B0%90%EC%A7%80)
-- [반응형 페이지 전환기](https://m4nd4r1n.notion.site/963333bc06d44e8aad9f76ec5a7ec829)
-- [외부 라이브러리 타입 선언기](https://m4nd4r1n.notion.site/d027c8ae0125419da02394c8028433d0)
+- [반응형 페이지 전환](https://m4nd4r1n.notion.site/963333bc06d44e8aad9f76ec5a7ec829)
+- [외부 라이브러리 타입 선언](https://m4nd4r1n.notion.site/d027c8ae0125419da02394c8028433d0)
 
 ## 🔧 기술 공유
 
