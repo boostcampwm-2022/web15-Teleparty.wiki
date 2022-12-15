@@ -433,6 +433,20 @@ interface GarticRoundInfo {
 }
 ```
 <br><br>
+## draw-cancel (Client)
+
+- 플레이어가 그림 그리기 완료를 취소할 때 발생
+
+### 요청 데이터 (없음)
+
+### 응답 이벤트: draw-cancel
+
+```tsx
+{
+  peerId: string;
+}
+```
+<br><br>
 ## game-end (Server)
 
 - 모든 라운드가 종료되었을 때 발생
