@@ -1,5 +1,7 @@
 # Teleparty API
 
+[이전 버전 링크](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API)
+
 # SOCKET - 방(공통)
 
 ### Client → Server
