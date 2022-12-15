@@ -10,7 +10,7 @@
 
 - [프로토타입, 기획서](https://www.figma.com/file/eJuCww7C0RmKiq6DLgi4Xn/%EB%94%94%EC%9E%90%EC%9D%B8?t=BTpDGieHs5LZM5xK-1)
 - [Backlog](https://docs.google.com/spreadsheets/d/16feIf7bpCfcW-cUfWg43fKz4TTCGxb8KIEMAMIwSpy4)
-- [API 명세](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API)
+- [API 명세](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API-v2)
 - [폴더 구조](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0)
 - [회의록](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [Tech Spec](https://docs.google.com/document/d/18kNFE36X32ze_L3WP3UDCB9kHxqq1CVvucLqLYYHjN8)
