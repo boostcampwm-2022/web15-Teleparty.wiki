@@ -6,22 +6,22 @@
 
 | event | payload | 설명 |
 | --- | --- | --- |
-| [join](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/_new#join-client) | 닉네임, 아바타Img, (방번호) | 새로운 플레이어가 방에 입장했을 때 발생 |
-| [disconnect](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/_new#disconnect-client) |  | 클라이언트 소켓 연결이 끊어졌을때 혹은 플레이어가 나갔을 때 발생 |
-| [game-start](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/_new#game-start-client) | 게임모드 | 게임을 시작할 때 발생 (어떤 모드를 선택했냐에 따라 서버에서 발생되는 이벤트 값이 달라짐) |
-| [mode-change](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/_new#mode-change-client) | 게임모드 | 모드를 변경했을 때 발생 |
-| [chatting](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/_new#chatting-client) | 메시지 | 채팅을 입력했을 때 발생 |
+| [join](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API-v2#join-client) | 닉네임, 아바타Img, (방번호) | 새로운 플레이어가 방에 입장했을 때 발생 |
+| [disconnect](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API-v2#disconnect-client) |  | 클라이언트 소켓 연결이 끊어졌을때 혹은 플레이어가 나갔을 때 발생 |
+| [game-start](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API-v2#game-start-client) | 게임모드 | 게임을 시작할 때 발생 (어떤 모드를 선택했냐에 따라 서버에서 발생되는 이벤트 값이 달라짐) |
+| [mode-change](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API-v2#mode-change-client) | 게임모드 | 모드를 변경했을 때 발생 |
+| [chatting](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API-v2#chatting-client) | 메시지 | 채팅을 입력했을 때 발생 |
 
 ### Server → Client
 
 | event | payload | 설명 |
 | --- | --- | --- |
-| [join](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/_new#join-client) | 방번호, 게임모드, 접속한 플레이어 정보 | 새로운 플레이어가 방에 입장했을 때 발생 |
-| [new-join](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/_new#join-client) | 플레이어아이디, 닉네임, 아바타URL, 방장여부, 마이크 상태 | 방에 들어와 있는 사람에게 새로운 플레이어가 접속했다고 알려줄 때 발생 |
-| [mode-change](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/_new#mode-change-client) | 게임 모드 | 방장이 게임 모드를 변경했을 때 발생 |
-| [chatting](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/_new#chatting-client) | 메시지 | 플레이어가 채팅을 입력했을 때 발생 |
-| [player-quit](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/_new#disconnect-client) | 나간사람 아이디, 새로운 방장 | 플레이어가 방에서 나갔을 때 발생 |
-| [error](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/_new#error-server) | 에러 메시지 | 서버에서 로직을 처리하던 도중 에러가 생겼을 때 발생 |
+| [join](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API-v2#join-client) | 방번호, 게임모드, 접속한 플레이어 정보 | 새로운 플레이어가 방에 입장했을 때 발생 |
+| [new-join](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API-v2#join-client) | 플레이어아이디, 닉네임, 아바타URL, 방장여부, 마이크 상태 | 방에 들어와 있는 사람에게 새로운 플레이어가 접속했다고 알려줄 때 발생 |
+| [mode-change](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API-v2#mode-change-client) | 게임 모드 | 방장이 게임 모드를 변경했을 때 발생 |
+| [chatting](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API-v2#chatting-client) | 메시지 | 플레이어가 채팅을 입력했을 때 발생 |
+| [player-quit](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API-v2#disconnect-client) | 나간사람 아이디, 새로운 방장 | 플레이어가 방에서 나갔을 때 발생 |
+| [error](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API-v2#error-server) | 에러 메시지 | 서버에서 로직을 처리하던 도중 에러가 생겼을 때 발생 |
 
 ## join (Client)
 
@@ -187,21 +187,20 @@ interface GarticRoundInfo {
 
 | event | payload | 설명 |
 | --- | --- | --- |
-| input-keyword | 제시어 | 턴 플레이어가 제시어를 입력했을 때 발생 |
-| chatting | 메시지 | 정답을 입력할 때 발생 |
-| round-ready |  | 라운드가 끝나고 다음 라운드로 넘어갈 준비를 하였을 때 발생 |
-| quit-game |  | 게임이 종료되고 방으로 이동할 때 발생 |
+| [input-keyword](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API-v2#input-keyword-client) | 제시어 | 턴 플레이어가 제시어를 입력했을 때 발생 |
+| [chatting](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API-v2#chatting-client-1) | 메시지 | 정답을 입력할 때 발생 |
+| [round-ready](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API-v2#round-ready-client) |  | 라운드가 끝나고 다음 라운드로 넘어갈 준비를 하였을 때 발생 |
+| [quit-game](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API-v2#quit-game--client) |  | 게임이 종료되고 방으로 이동할 때 발생 |
 
 ### Server → Client
 
 | event | payload | 설명 |
 | --- | --- | --- |
-| game-start | 총 라운드, 제한시간, 현재 라운드, 턴플레이어 아이디 | 방장이 퀴즈모드를 선택하고 게임을 시작했을 때 발생 |
-| draw-start | 턴플레이어 아이디 | 턴 플레이어가 제시어 입력을 완료했을 때 발생 |
-| round-end | 정답자 아이디, 제시어, 플레이어 점수정보, 마지막라운드 여부 | 플레이어가 제시어를 맞추거나 제한시간이 끝날때까지 아무도 제시어를 맞추지 못했을 때 발생 |
-| round-ready | 플레이어 아이디 | 플레이어가 다음 라운드로 이동할 준비가 되었을 때 발생 |
-| round-start | 제한시간, 현재라운드, 턴플레이어 아이디 | 모든 플레이어가 준비가 되었을 때 발생 |
-| quit-game | 플레이어 아이디 | 게임이 종료되고 플레이어가 방으로 이동했을 때 혹은 게임 중간에 플레이어가 나갔을 때 발생 |
+| [game-start](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API-v2#game-start-client) | 총 라운드, 제한시간, 현재 라운드, 턴플레이어 아이디 | 방장이 퀴즈모드를 선택하고 게임을 시작했을 때 발생 |
+| [draw-start](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API-v2#input-keyword-client) | 턴플레이어 아이디 | 턴 플레이어가 제시어 입력을 완료했을 때 발생 |
+| [round-end](round-end https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API-v2#round-end-server) | 정답자 아이디, 제시어, 플레이어 점수정보, 마지막라운드 여부 | 플레이어가 제시어를 맞추거나 제한시간이 끝날때까지 아무도 제시어를 맞추지 못했을 때 발생 |
+| [round-start](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API-v2#round-ready-client) | 제한시간, 현재라운드, 턴플레이어 아이디 | 모든 플레이어가 준비가 되었을 때 발생 |
+| [quit-game](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API-v2#quit-game--client) | 플레이어 아이디 | 게임이 종료되고 플레이어가 방으로 이동했을 때 혹은 게임 중간에 플레이어가 나갔을 때 발생 |
 <br><br>
 ## input-keyword (Client)
 
@@ -318,11 +317,11 @@ interface GarticRoundInfo {
 
 | event | payload | 설명 |
 | --- | --- | --- |
-| input-keyword | 제시어 | 플레이어가 제시어를 입력 완료했을 때 발생 |
-| keyword-cancel |  | 플레이어가 제시어 입력 완료를 취소할 때 발생 |
-| draw-input | 그림 데이터 | 플레이어가 그림 그리기를 완료했을 때 발생 |
+| [input-keyword](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API-v2#input-keyword-client-1) | 제시어 | 플레이어가 제시어를 입력 완료했을 때 발생 |
+| [keyword-cancel](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API-v2#keyword-cancel-client) |  | 플레이어가 제시어 입력 완료를 취소할 때 발생 |
+| [draw-input](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API-v2#draw-input-client) | 그림 데이터 | 플레이어가 그림 그리기를 완료했을 때 발생 |
 | draw-cancel |  | 플레이어가 그림 그리기 완료를 취소했을 때 발생 |
-| request-album |  | 게임이 종료되고 플레이어의 앨범을 요청할 때 발생 |
+| [request-album](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API-v2#request-album-client) |  | 게임이 종료되고 플레이어의 앨범을 요청할 때 발생 |
 | quit-game |  | 게임이 종료되고 방으로 이동할 때 발생 |
 
 ### Server → Client
@@ -330,16 +329,16 @@ interface GarticRoundInfo {
 | event | payload | 설명 |
 | --- | --- | --- |
 | game-start | 게임모드, 총 라운드, 제한시간, 현재 라운드 | 방장이 릴레이모드를 선택하고 게임을 시작했을 때 발생 |
-| input-keyword | 플레이어 아이디 | 게임이 시작되고 제시어를 입력할때 발생 |
-| keyword-cancel | 플레이어 아이디 | 제시어 입력을 취소했을 때 발생 |
-| draw-input | 플레이어 아이디 | 플레이어가 그림 그리기를 완료했을 때 발생 |
+| [input-keyword](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API-v2#input-keyword-client-1) | 플레이어 아이디 | 게임이 시작되고 제시어를 입력할때 발생 |
+| [keyword-cancel](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API-v2#keyword-cancel-client) | 플레이어 아이디 | 제시어 입력을 취소했을 때 발생 |
+| [draw-input](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API-v2#draw-input-client) | 플레이어 아이디 | 플레이어가 그림 그리기를 완료했을 때 발생 |
 | draw-cancel | 플레이어 아이디 | 플레이어가 그림 그리기 완료를 취소했을 때 발생 |
-| time-out |  | 시간이 종료되었을 때 발생 |
-| draw-start | 제시어, 그림, 제한시간, 현재 라운드 | 모든 플레이어가 제시어입력을 완료했을 때 발생 |
-| keyword-input-start | 제시어, 그림, 제한시간, 현재 라운드 | 모든 플레이어가 그림그리기를 완료했을 때 발생 |
-| game-end |  | 모든 라운드가 종료되었을 때 발생 |
-| album | 플레이어아이디(앨범주인), 마지막여부, 입력플레이어, 키워드, 이미지  | 앨범 데이터를 요청했을 때 발생 |
-| quit-game | 플레이어아이디 | 플레이어가 방으로 이동했거나 게임을 나갔을 때 발생 |
+| [time-out](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API-v2#time-out-server) |  | 시간이 종료되었을 때 발생 |
+| [draw-start](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API-v2#input-keyword-client-1) | 제시어, 그림, 제한시간, 현재 라운드 | 모든 플레이어가 제시어입력을 완료했을 때 발생 |
+| [keyword-input-start](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API-v2#draw-input-client) | 제시어, 그림, 제한시간, 현재 라운드 | 모든 플레이어가 그림그리기를 완료했을 때 발생 |
+| [game-end](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API-v2#game-end-server) |  | 모든 라운드가 종료되었을 때 발생 |
+| [album](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API-v2#request-album-client) | 플레이어아이디(앨범주인), 마지막여부, 입력플레이어, 키워드, 이미지  | 앨범 데이터를 요청했을 때 발생 |
+| [quit-game](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/API-v2#quit-game-client) | 플레이어아이디 | 플레이어가 방으로 이동했거나 게임을 나갔을 때 발생 |
 <br><br>
 ## input-keyword (Client)
 
