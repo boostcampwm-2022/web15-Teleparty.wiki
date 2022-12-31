@@ -89,3 +89,4 @@
 - [5주차](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/12.10-%ED%83%80%EC%9E%85%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-%EC%8A%A4%ED%84%B0%EB%94%94)
 - [6주차 는.. 쉬는 날ㅋㅋ]()
 - [7주차](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/12.24-%ED%83%80%EC%9E%85%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-%EC%8A%A4%ED%84%B0%EB%94%94)
+- [8주차](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/12.31-%ED%83%80%EC%9E%85%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-%EC%8A%A4%ED%84%B0%EB%94%94)
