@@ -58,7 +58,7 @@
 - [NGINX에 HTTPS 적용과정](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/NGINX%EC%97%90-HTTPS-%EC%A0%81%EC%9A%A9-%EA%B3%BC%EC%A0%95)
 - [NGINX redirect 설정](https://github.com/boostcampwm-2022/web15-Teleparty/wiki/NGINX-%EB%A6%AC%EB%8B%A4%EC%9D%B4%EB%A0%89%ED%8A%B8-%EC%84%A4%EC%A0%95)
 - [타이머 초기화 문제 (feat. memo)](https://m4nd4r1n.notion.site/feat-memo-54cfe9b91a694ab293313ffef93357ce)
-- [REDIS 트랜잭션 문제](https://noisy-flannel-a47.notion.site/redis-fbd111be1a884177b551922cab914f59)
+- [REDIS 동시성 제어 문제](https://noisy-flannel-a47.notion.site/redis-fbd111be1a884177b551922cab914f59)
 
 ## 📝 개발 일지
 
